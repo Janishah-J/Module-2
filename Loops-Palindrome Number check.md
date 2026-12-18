@@ -30,10 +30,15 @@ else:
     print(f"{num} is not a palindrome.")
 ## Output
 Test Case 1 (Palindrome):
+
 Enter a number: 121
 121 is a palindrome.
+
 Test Case 2 (Not a Palindrome):
+
 Enter a number: 123
 123 is not a palindrome.
+
 ## Result
+
 The Python program successfully reverses the digits of the user-supplied integer using a while loop and checks whether it is a palindrome by comparing the reversed number with the original input.
