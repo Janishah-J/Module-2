@@ -46,26 +46,4 @@ Enter the number of rows: 5
  1 3 3 1 
 1 4 6 4 1
 ## Result
-The Python program successfully generates Pascal's Triangle for the user-specified number of rows using combinations 
-𝐶
-(
-𝑛
-,
-𝑘
-)
-=
-𝑛
-!
-𝑘
-!
-(
-𝑛
-−
-𝑘
-)
-!
-C(n,k)= 
-k!(n−k)!
-n!
-​
-  (via math.comb) and centered spacing.
+The Python program successfully generates Pascal's Triangle for the user-specified number of rows using combinations $C(n, k) = \frac{n!}{k!(n-k)!}$ (via math.comb) and centered spacing.
